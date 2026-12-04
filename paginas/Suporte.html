@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../img/GTA6Trailer2.png" type="imagem/x-icon">
+    <link rel="stylesheet">
+    <a href="https://fonts.googleapis.com/css2?family=Sofia&display=swap"></a>
+    <link rel="stylesheet" type="text/css" href="../css/estilo.css">
+    <title>Suporte ao Usuário</title>
+  </head>
+  <body>
+    <header>
+      <h1>Suporte ao Usuário</h1>
+      <p>Envia informações sobre alguma indetificado no site</p>
+      <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../paginas/história.html">História</a>
+        <a href="../paginas/personagens.html">Personagens</a>
+        <a href="../paginas/mapa.html">Mapa de Leonida</a>
+      </nav>
+    </header>
+    
+    <main>
+      <section>
+        <h2>Formulario de Relato de Problema</h2>
+        <form mathod="post" action="#">
+          <fieldset>
+            <legend Indentificação do Usuário></legend>
+            <table class="tebela_dados">
+          <tr>
+            <td><label for="nome_usuario">Nome</label></td>
+            <td>
+              <input
+              type="text"
+              id="nome_usuario"
+              name="nome_usuario"
+              required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email_usuario">E-mail</label></td>
+            <td>
+              <input
+              type="email"
+              id="email_usuario"
+              name="email_usuario"
+              required>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email_usuario">Email:</label></td>
+            <td>
+              <input
+                type="email"
+                id="email_usuario"
+                name="email_usuario"
+                required
+              />
+            </td>
+          </tr>
+          <tr
+          <td>
+            <label for="pagina">Numero da pagina (1 a 6):</label>
+          </td>
+          <td>
+            <input
+            type="number"
+            id="pagina_numero"
+            min="1"
+            max="6"
+            required>
+          </td>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend>Detalhes do problema</legend>
+        <table class="tabela_dados">
+          <tr>
+            <td><label for="tipo_problema">Tipo de problema:</label></td>
+            <td>
+              <select id="tipo_problema" name="Tipo de problema" required>
+                <option value="">Seleciona</option>
+                <option value="link">Link quabrado</option>
+                <option value="imagem">Imagem ou video ou exebição</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="descrção_problema">Descrição do problema</label>
+            </td>
+            <td>
+              <textarea
+              id="descrição_problema"
+              name="descrição_problema"
+              rows="4"
+              cols="40"
+              required>
+            </textarea>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" align="center">
+              <button type="submit">Enviar</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+      </fieldset>
+    </main>
+    <footer>
+      <p><a href="../index.html">Voltar para a página De Inicio</a></p>
+      <p><small>Projeto Academico - Desenvolvimento Web I</small></p>
+    </footer>
+  </body>
+</html>

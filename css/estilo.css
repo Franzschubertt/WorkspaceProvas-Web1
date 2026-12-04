@@ -1,0 +1,103 @@
+body {
+  background-color: hsl(20, 100% 95%);
+  color: hsl(20, 80%, 15%);
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 25px;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: hsl(20, 90% 82%);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+}
+header h1 {
+  color: hsl(20, 90%, 20%);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+nav {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+nav a {
+  display: inline-block;
+  background-color: rgb(255, 255, 255, 0.35);
+  color: hsl(20, 90%, 18%);
+  margin-left: 8px;
+  margin-top: 5px;
+  padding-bottom: 5px;
+  padding-bottom: 8px;
+  padding-left: 14px;
+  padding-right: 14px;
+  border-radius: 12px;
+}
+nav a:hover {
+  background-color: hsl(210, 90% 45%);
+  color: (210, 20%, 98%);
+}
+main {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+section {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  padding-top: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+  background-color: hsl(210, 60%, 96%);
+  border-radius: 10px;
+  box-shadow: 6px 6px 10px 3px hsl(210, 40%, 55%);
+}
+section > h2 {
+  color: hsl(210, 85%, 28%);
+  margin-top: 0px;
+  margin-bottom: 12px;
+}
+section p {
+  word-spacing: 2px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+figure {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: center;
+}
+ul > li > ul {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  margin-bottom: 8px;
+}
+table {
+  width: 85%;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+}
+table th {
+  background-color: hsl(210, 75% 80%);
+  color: hsl(210, 85%, 20%);
+  padding-top: 15px;
+  padding-bottom: 14px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-bottom-width: 2px;
+  border-style: solid;
+  border-bottom-color: hsl(210, 60%, 50%);
+}
+table th
